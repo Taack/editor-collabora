@@ -1,7 +1,7 @@
 package collabora
 
-import attachement.AttachmentSecurityService
-import attachement.AttachmentUiService
+import attachment.AttachmentSecurityService
+import attachment.AttachmentUiService
 import attachment.Attachment
 import crew.User
 import grails.compiler.GrailsCompileStatic
