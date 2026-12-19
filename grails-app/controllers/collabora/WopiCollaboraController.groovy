@@ -11,7 +11,7 @@ import grails.plugin.springsecurity.annotation.Secured
 import grails.web.api.WebAttributes
 import org.codehaus.groovy.runtime.MethodClosure
 import taack.domain.TaackAttachmentService
-import taack.render.TaackSaveService
+import taack.domain.TaackSaveService
 import taack.render.TaackUiService
 import taack.ui.dsl.common.ActionIcon
 
